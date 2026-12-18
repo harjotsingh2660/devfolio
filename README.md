@@ -7,3 +7,4 @@ Personal responsive developer portfolio built with semantic HTML, CSS custom pro
 
 ## Run Locally
 Open `index.html` in any browser, or serve the folder with a local static server.
+Adding a brief feature and checklist notes.
